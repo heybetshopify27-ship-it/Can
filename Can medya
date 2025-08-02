@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Can Medya - Sosyal Medya Hizmetleri</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            margin: 0 0 10px 0;
+        }
+        .whatsapp {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Can Medya</h1>
+    <p>Takipçi, Beğeni ve İzlenme Satış Hizmetleri</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Instagram Takipçi (Gerçek)</h3>
+        <p>1000 takipçi = 15 TL</p>
+    </div>
+    <div class="card">
+        <h3>TikTok Beğeni</h3>
+        <p>1000 beğeni = 7 TL</p>
+    </div>
+    <div class="card">
+        <h3>Youtube İzlenme</h3>
+        <p>1000 izlenme = 10 TL</p>
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+        <a class="whatsapp" href="https://wa.me/905428447856" target="_blank">WhatsApp'tan Sipariş Ver</a>
+    </div>
+</div>
+
+</body>
+</html>
